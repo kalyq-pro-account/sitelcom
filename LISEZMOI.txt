@@ -1,0 +1,7 @@
+SITELCOM - Pack d’hébergement
+
+1. Envoyez TOUS ces fichiers à la racine de votre hébergement (dossier public_html / www), sans les mettre dans un sous-dossier.
+2. Le site est index.html. Les images sont déjà intégrées dedans.
+3. Si votre domaine n’est pas https://sitelcom.com, remplacez cette adresse dans index.html, robots.txt et sitemap.xml.
+4. Quand les vrais liens des réseaux sociaux existent, remplacez les href="#" du pied de page (et ajoutez-les dans "sameAs" du bloc JSON-LD de index.html).
+5. Après la mise en ligne, soumettez sitemap.xml dans Google Search Console.
